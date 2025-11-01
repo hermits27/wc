@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Tickets</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        h1 { text-align: center; }
+        .movies { display: flex; justify-content: center; gap: 20px; }
+        .movie { border: 1px solid #ccc; padding: 15px; }
+        .movie img { width: 200px; height: auto; }
+        .timings { margin-top: 10px; }
+        .timings span { background: #f4f4f4; padding: 5px 8px; margin: 2px; cursor: pointer; }
+        .seat-selection { margin-top: 20px; }
+        .seat { width: 30px; height: 30px; background: #eee; border: 1px solid #aaa; display: inline-block; margin: 3px; }
+        .seat:hover { background: #5cb85c; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Now Showing</h1>
+    <div class="movies">
+        <div class="movie">
+            <img src="https://placehold.co/200x300/EEE/31343C?text=Movie+1" alt="Movie 1">
+            <h3>Action Movie</h3>
+            <div class="timings">
+                <span>10:00 AM</span> <span>1:00 PM</span> <span>4:00 PM</span>
+            </div>
+        </div>
+        <div class="movie">
+            <img src="https://placehold.co/200x300/EEE/31343C?text=Movie+2" alt="Movie 2">
+            <h3>Comedy Movie</h3>
+            <div class="timings">
+                <span>11:00 AM</span> <span>2:00 PM</span> <span>5:00 PM</span>
+            </div>
+        </div>
+    </div>
+    <div class="seat-selection">
+        <h2>Select Seats</h2>
+        <div class="seat"></div> <div class="seat"></div> <div class="seat"></div> <div class="seat"></div>
+    </div>
+</body>
+</html>

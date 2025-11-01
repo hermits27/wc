@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        body { font-family: Arial, sans-serif; text-align: center; }
+        header { padding: 50px; background: #333; color: white; }
+        header img { width: 150px; height: 150px; border-radius: 50%; }
+        section { padding: 30px; animation: fadeIn 1s ease-in-out; }
+        h2 { border-bottom: 2px solid #0275d8; display: inline-block; padding-bottom: 5px; }
+        .skills ul { list-style: none; padding: 0; }
+        .skills li { display: inline-block; background: #f4f4f4; padding: 10px; margin: 5px; border-radius: 5px; }
+        .gallery { display: flex; justify-content: center; gap: 20px; }
+        .project { border: 1px solid #ddd; width: 300px; }
+        .project img { width: 100%; height: auto; }
+        .project p { padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://placehold.co/150x150/EEE/31343C?text=My+Photo" alt="Profile Picture">
+        <h1>John Doe</h1>
+        <p>Web Developer</p>
+    </header>
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li></ul>
+    </section>
+    <section class="gallery">
+        <h2>Project Gallery</h2>
+        <div class="project-gallery">
+            <div class="project">
+                <img src="https://placehold.co/300x200/EEE/31343C?text=Project+1" alt="Project 1">
+                <p>Description for project 1.</p>
+            </div>
+            <div class="project">
+                <img src="https://placehold.co/300x200/EEE/31343C?text=Project+2" alt="Project 2">
+                <p>Description for project 2.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

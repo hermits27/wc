@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Job Application Form</h3>
+
+<form onsubmit="return validateForm()">
+  Email: <input type="text" id="email"><br><br>
+  Phone: <input type="text" id="phone"><br><br>
+  Resume: <input type="file" id="resume"><br><br>
+  <input type="submit" value="Apply">
+</form>
+
+<script>
+function validateForm() {
+  let email = document.getElementById("email").value;
+  let phone = document.getElementById("phone").value;
+  let resume = document.getElementById("resume").value;
+
+  if(!/^[\w.%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)) {
+    alert("Invalid Email");
+    return false;
+  }
+  if(!/^\d{10}$/.test(phone)) {
+    alert("Enter 10 digit phone number");
+    return false;
+  }
+  if(resume == "") {
+    alert("Please upload your resume");
+    return false;
+  }
+  alert("Form Submitted Successfully!");
+  return true;
+}
+</script>
+
+</body>
+</html>

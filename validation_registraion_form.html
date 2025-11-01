@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form Validation</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+  First Name: <input type="text" id="fname"><br><br>
+  Password: <input type="password" id="password"><br><br>
+  Email ID: <input type="text" id="email"><br><br>
+  Mobile No: <input type="text" id="mobile"><br><br>
+  <input type="submit" value="Register">
+</form>
+
+<script>
+function validateForm() {
+  let name = document.getElementById("fname").value;
+  let pass = document.getElementById("password").value;
+  let email = document.getElementById("email").value;
+  let mobile = document.getElementById("mobile").value;
+
+  // Name: only alphabets and exactly 6 characters
+  let namePattern = /^[A-Za-z]{6}$/;
+  if (!namePattern.test(name)) {
+    alert("First name must contain only alphabets and be exactly 6 characters long.");
+    return false;
+  }
+
+  // Password: minimum 6 characters, alphanumeric
+  let passPattern = /^[A-Za-z0-9]{6,}$/;
+  if (!passPattern.test(pass)) {
+    alert("Password must be at least 6 characters and alphanumeric.");
+    return false;
+  }
+
+  // Email validation (simple check)
+  let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/;
+  if (!emailPattern.test(email)) {
+    alert("Please enter a valid email address.");
+    return false;
+  }
+
+  // Mobile number: exactly 10 digits
+  let mobilePattern = /^[0-9]{10}$/;
+  if (!mobilePattern.test(mobile)) {
+    alert("Mobile number must contain exactly 10 digits.");
+    return false;
+  }
+
+  alert("Registration Successful!");
+  return true;
+}
+</script>
+
+</body>
+</html>

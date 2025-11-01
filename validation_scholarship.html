@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scholarship Form</title>
+<style>
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+form {
+  background-color: #1e1e1e;
+  display: inline-block;
+  padding: 25px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+input {
+  margin: 8px;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+}
+input[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+</style>
+</head>
+
+<body>
+<h2>🎓 Scholarship Application Form</h2>
+
+<form onsubmit="return validateForm()">
+  <label>Student Name:</label><br>
+  <input type="text" id="name"><br>
+
+  <label>Marks (%):</label><br>
+  <input type="number" id="marks"><br>
+
+  <label>Upload Document:</label><br>
+  <input type="file" id="doc"><br><br>
+
+  <input type="submit" value="Apply">
+</form>
+
+<script>
+function validateForm() {
+  let name = document.getElementById("name").value.trim();
+  let marks = document.getElementById("marks").value;
+  let doc = document.getElementById("doc").value;
+
+  if (name.length < 3 || !/^[a-zA-Z\s]+$/.test(name)) {
+    alert("Enter a valid name (only alphabets, min 3 chars)");
+    return false;
+  }
+  if (marks === "" || marks < 0 || marks > 100) {
+    alert("Enter valid Marks Percentage (0–100)");
+    return false;
+  }
+  if (doc === "") {
+    alert("Please upload your document");
+    return false;
+  }
+
+  alert("Application Submitted Successfully!");
+  return true;
+}
+</script>
+</body>
+</html>

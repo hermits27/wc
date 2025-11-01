@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+form {
+  background-color: #1e1e1e;
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+input, select {
+  margin: 5px;
+}
+input[type="submit"] {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+</style>
+</head>
+
+<body>
+<h2>📝 Survey Form</h2>
+
+<form onsubmit="return validateForm()">
+  <p>Gender:</p>
+  <input type="radio" name="gender" value="Male">Male
+  <input type="radio" name="gender" value="Female">Female<br><br>
+
+  <p>Hobbies:</p>
+  <input type="checkbox" name="hobby" value="Reading">Reading
+  <input type="checkbox" name="hobby" value="Music">Music
+  <input type="checkbox" name="hobby" value="Sports">Sports<br><br>
+
+  <p>Country:</p>
+  <select id="country">
+    <option value="">--Select--</option>
+    <option>India</option>
+    <option>USA</option>
+    <option>Japan</option>
+  </select><br><br>
+
+  <input type="submit" value="Submit">
+</form>
+
+<script>
+function validateForm() {
+  let gender = document.querySelector('input[name="gender"]:checked');
+  let hobbies = document.querySelectorAll('input[name="hobby"]:checked');
+  let country = document.getElementById("country").value;
+
+  if (!gender) { alert("Select Gender"); return false; }
+  if (hobbies.length == 0) { alert("Select at least one Hobby"); return false; }
+  if (country == "") { alert("Select a Country"); return false; }
+
+  alert("Survey Submitted Successfully!");
+  return true;
+}
+</script>
+</body>
+</html>

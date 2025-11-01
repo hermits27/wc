@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Food Spot</title>
+    <style>
+        body { font-family: 'Georgia', serif; margin: 20px; }
+        h1 { text-align: center; }
+        .menu { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; }
+        .menu-item { margin-bottom: 10px; }
+        .menu-item h3 { margin: 0; }
+        .menu-item p { margin: 5px 0 0 0; color: #555; }
+        .special { background: #fff8e1; border: 2px solid #f0ad4e; padding: 15px; text-align: center; }
+        .contact-form { border: 1px solid #ccc; padding: 20px; max-width: 500px; margin: 20px auto; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; }
+        .form-group input, .form-group textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+        .form-group button { background: #d9534f; color: white; padding: 10px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>The Food Spot</h1>
+    <section class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <h3>Pasta Carbonara</h3>
+            <p>Creamy pasta with bacon and parmesan. $15</p>
+        </div>
+        <div class="menu-item">
+            <h3>Margherita Pizza</h3>
+            <p>Classic tomato, mozzarella, and basil. $12</p>
+        </div>
+    </section>
+    <section class="special">
+        <h2>Chef's Special</h2>
+        <p>Truffle Risotto - A seasonal delight!</p>
+    </section>
+    <form class="contact-form">
+        <h2>Contact Us</h2>
+        <div class="form-group">
+            <label for="name">Name</label><input type="text" id="name">
+        </div>
+        <div class="form-group">
+            <label for="message">Message</label><textarea id="message"></textarea>
+        </div>
+        <div class="form-group">
+            <button type="submit">Send</button>
+        </div>
+    </form>
+</body>
+</html>
